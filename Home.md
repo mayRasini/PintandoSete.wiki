@@ -1,1 +1,9 @@
-Welcome to the PintandoSete wiki!
+# Escola de Arte
+
+## Modernismo
+
+## Renascimento
+
+## Surrealismo
+
+## Realismo
